@@ -1,16 +1,70 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Jayanth K C 👋</h1>
 
-<!--
-**jayanthkc262-byte/jayanthkc262-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Software Engineering | Applied AI | Embedded Systems
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+B.Tech Electronics & Communication Engineering • Class of 2027<br>
+JAIN (Deemed-to-be University), Bengaluru, India
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I'm an Electronics and Communication Engineering student interested
+in building software that connects artificial intelligence,
+backend development and embedded systems.
+
+- 🔭 Building computer vision and automation applications
+- 🌱 Learning data structures, algorithms and system design
+- 🧪 Interested in software testing and API development
+- 🎯 Seeking graduate software engineering opportunities
+
+## Technologies & Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+
+## Featured Project
+
+### ♻️ EcoSort — AI-Powered Waste Classification
+
+A computer vision application that classifies waste images into
+six categories and supports human review of uncertain predictions.
+
+- MobileNetV2-based image classification
+- FastAPI backend and React interface
+- ONNX Runtime for model inference
+- Confidence-based prediction review
+- 10 automated tests passed
+
+**[View Source Code](https://github.com/jayanthkc262-byte/ecosort)**
+ ·
+**[Try Live Demo](https://ecosort-materials.openoleander4.chatgpt.site/)**
+
+## Technical Training
+
+- Software Testing and Automation
+- Industry-Driven FPGA Design Flow
+- Microcontrollers and Embedded Systems
+- Antenna Design and Electromagnetic Simulation
+- Cadence Virtuoso and CST Studio Suite
+
+## Engineering Activities
+
+**Anvesha — Government School Project**
+
+Participated in developing an automatic library book-picking
+machine as a team engineering project.
+
+---
+
+<p align="center">
+Open to internships, graduate engineering roles and collaborative projects.
+</p>
