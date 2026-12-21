@@ -31,6 +31,16 @@ backend development and embedded systems.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, JavaScript, C, basic C++ |
+| APIs and data | FastAPI, REST APIs, SQL, SQLite, MySQL, NumPy |
+| Testing and debugging | Python unittest, Postman, VS Code debugger |
+| Machine learning | MobileNetV2, ONNX Runtime, recurrent neural networks |
+| Web and embedded systems | React, Streamlit, ESP32, GNSS, ESP-NOW, GSM |
+| Cloud fundamentals | AWS, Microsoft Azure, Google Cloud (GCP) |
+| Data engineering and systems fundamentals | PySpark, Linux |
+
 ## Featured Project
 
 ### ♻️ EcoSort — AI-Powered Waste Classification
