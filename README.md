@@ -11,31 +11,32 @@ JAIN (Deemed-to-be University), Bengaluru, India
 
 ---
 
-I build ESP32 sensor systems and Python applications. My projects range from measuring how quickly a tracker detects a geofence breach to visualising turbofan health across 21 sensor channels.
+I build embedded systems and Python applications that turn sensor readings into decisions. In Animal Tracking, a boundary crossing triggers a local alert. In PrognosAI, you can replay 21 turbofan sensor channels and see how estimated engine life changes over time.
+
+<p align="center">
+  <strong>Try a live demo</strong> &nbsp; · &nbsp; <a href="https://prognosai-fleet.openoleander4.chatgpt.site/">Explore turbofan health</a> &nbsp; · &nbsp; <a href="https://ecosort-materials.openoleander4.chatgpt.site/">Classify a waste image</a>
+</p>
 
 [Software projects](#featured-projects) · [Embedded systems](#embedded-systems-and-iot-projects) · [Internship](#internship) · [Certificates](#certificates)
 
 ## Technologies & Tools
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+| Area | Tools and techniques | See the work |
+| --- | --- | --- |
+| Predictive modelling | Python, NumPy, GRU, XGBoost | [PrognosAI](https://github.com/jayanthkc262-byte/prognosai) |
+| Computer vision | MobileNetV2, ONNX Runtime, FastAPI, React | [EcoSort](https://github.com/jayanthkc262-byte/ecosort) |
+| Web and data | Flask, JavaScript, SQLite, CSV, serial communication | [Tracking dashboard](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/app.py) |
+| Embedded systems | C/C++, ESP32, ESP-NOW, UART, GNSS, GSM | [Geofencing firmware](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/Transmitter.ino) |
+| Hardware interfaces | SPI, I²C, RFID, OLED, real-time clock | [RFID monitor](https://github.com/jayanthkc262-byte/rfid-asset-monitor) |
+| Sensor measurements | Arduino UNO Q, analog sampling, vibration event counting | [BoltGuard](https://github.com/jayanthkc262-byte/boltguard) |
+| Monitoring and visualisation | ESP32, Wi-Fi, TCP/IP, interactive simulation | [Smart Drainage](https://github.com/jayanthkc262-byte/smart-drainage) |
+| Testing and automation | Python unittest, C++ assertions, GitHub Actions | [Parser tests](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/test_parser.py) · [Timing tests](https://github.com/jayanthkc262-byte/rfid-asset-monitor/blob/main/test.cpp) |
 
-| Area | Technologies |
-| --- | --- |
-| Programming | Python, JavaScript, C, basic C++ |
-| APIs and data | FastAPI, REST APIs, SQL, SQLite, MySQL, NumPy |
-| Testing and debugging | Python unittest, Postman, VS Code debugger |
-| Machine learning | MobileNetV2, ONNX Runtime, recurrent neural networks |
-| Web interfaces | React, Streamlit |
-| Embedded development | Embedded C, ESP32, Arduino IDE, sensor interfacing |
-| Communication | UART, SPI, I²C, ESP-NOW, TCP/IP, GNSS, GSM/GPRS |
-| Electronics and simulation | Verilog HDL, MATLAB, Proteus, circuit design |
-| Cloud fundamentals | AWS, Microsoft Azure, Google Cloud (GCP) |
-| Data engineering and systems fundamentals | PySpark, Linux |
+### Additional tools and training
+
+- **Development** · GitHub, VS Code, Arduino IDE, Postman, REST APIs, SQL, MySQL, Streamlit
+- **Electronics and design** · Embedded C, Verilog HDL, MATLAB, Proteus, Cadence Virtuoso, CST Studio Suite
+- **Cloud and data fundamentals** · AWS, Microsoft Azure, Google Cloud, PySpark, Linux
 
 ## Featured Projects
 
