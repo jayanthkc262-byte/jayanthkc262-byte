@@ -62,19 +62,21 @@ six categories and supports human review of uncertain predictions.
 
 ## Embedded Systems and IoT Projects
 
-### Animal Tracking and Geofencing — Major Project
+### [Animal Tracking and Geofencing](https://github.com/jayanthkc262-byte/animal-tracking) · Major project
 
-I independently built an ESP32 tracker that uses GNSS coordinates and the Haversine formula to detect boundary crossings. It combines motion sensing, ESP-NOW communication and a local buzzer with backup SMS alerts through a SIM800C module.
+Our team combined ESP32, GNSS and ESP-NOW to detect boundary crossings and trigger a buzzer, with optional SIM800C SMS alerts. The Flask dashboard maps recorded routes. The original project reported **over 98% packet delivery** up to **160 m** in line-of-sight tests and **412 ms** mean breach-to-buzzer delay. The public receiver adaptation awaits hardware retesting.
 
-In line-of-sight tests up to **160 m**, more than **98%** of ESP-NOW packets arrived successfully. The buzzer sounded an average of **412 ms** after a boundary breach.
+### [RFID Asset Monitor](https://github.com/jayanthkc262-byte/rfid-asset-monitor)
 
-### BoltGuard AI — Bolt Loosening Detection
+An ESP32 reads MFRC522 tags and shows recent scans on an OLED with a real-time clock. Six C++ assertions check startup, pulse timing and timeout behaviour.
 
-I built an ESP32 prototype that monitors vibration (SW-420) and force (FSR402) for changes associated with bolt loosening. An OLED and multicolour LEDs display the system state. A TB6612FNG driver controls a DC vibration motor for physical alerts.
+### [BoltGuard AI](https://github.com/jayanthkc262-byte/boltguard) · Joint monitoring experiment
 
-### Smart City Drainage Monitoring — April 2026
+An Arduino UNO Q samples an FSR402 force sensor and counts SW-420 vibration transitions. The calibration sketch compares five-second observation windows. Looseness classification is a future step.
 
-I programmed an ESP32 in Embedded C/C++ to flag potential blockages using water-flow and ultrasonic readings. A DHT11 measures temperature and humidity. The system sends readings and mobile alerts over Wi-Fi using TCP/IP.
+### [Smart City Drainage Monitoring](https://github.com/jayanthkc262-byte/smart-drainage) · April 2026
+
+Our ESP32 prototype monitored water flow, clearance, gas sensor response, temperature and humidity. The public case study includes an interactive simulation using synthetic readings.
 
 **Research submission** · Smart City Drainage Monitoring System with Blockage Detection — submitted to NCISF 2026, under review.
 
