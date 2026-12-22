@@ -41,7 +41,13 @@ backend development and embedded systems.
 | Cloud fundamentals | AWS, Microsoft Azure, Google Cloud (GCP) |
 | Data engineering and systems fundamentals | PySpark, Linux |
 
-## Featured Project
+## Featured Projects
+
+### PrognosAI 4.0 — Turbofan Predictive Maintenance
+
+Our team project explores remaining useful life across **707 simulated engines** and **104,897 operating cycles** from NASA C-MAPSS. Replay 21 sensor channels, inspect GRU life estimates, or run XGBoost predictions on a CSV in your browser.
+
+[**View Source Code**](https://github.com/jayanthkc262-byte/prognosai) · [**Try Live Demo**](https://prognosai-fleet.openoleander4.chatgpt.site/)
 
 ### ♻️ EcoSort — AI-Powered Waste Classification
 
