@@ -11,16 +11,9 @@ JAIN (Deemed-to-be University), Bengaluru, India
 
 ---
 
-## About Me
+I build ESP32 sensor systems and Python applications. My projects range from measuring how quickly a tracker detects a geofence breach to visualising turbofan health across 21 sensor channels.
 
-I'm an Electronics and Communication Engineering student interested
-in building software that connects artificial intelligence,
-backend development and embedded systems.
-
-- 🔭 Building computer vision and automation applications
-- 🌱 Learning data structures, algorithms and system design
-- 🧪 Interested in software testing and API development
-- 🎯 Seeking graduate software engineering opportunities
+[Software projects](#featured-projects) · [Embedded systems](#embedded-systems-and-iot-projects) · [Internship](#internship) · [Certificates](#certificates)
 
 ## Technologies & Tools
 
@@ -37,7 +30,10 @@ backend development and embedded systems.
 | APIs and data | FastAPI, REST APIs, SQL, SQLite, MySQL, NumPy |
 | Testing and debugging | Python unittest, Postman, VS Code debugger |
 | Machine learning | MobileNetV2, ONNX Runtime, recurrent neural networks |
-| Web and embedded systems | React, Streamlit, ESP32, GNSS, ESP-NOW, GSM |
+| Web interfaces | React, Streamlit |
+| Embedded development | Embedded C, ESP32, Arduino IDE, sensor interfacing |
+| Communication | UART, SPI, I²C, ESP-NOW, TCP/IP, GNSS, GSM/GPRS |
+| Electronics and simulation | Verilog HDL, MATLAB, Proteus, circuit design |
 | Cloud fundamentals | AWS, Microsoft Azure, Google Cloud (GCP) |
 | Data engineering and systems fundamentals | PySpark, Linux |
 
@@ -63,6 +59,37 @@ six categories and supports human review of uncertain predictions.
 **[View Source Code](https://github.com/jayanthkc262-byte/ecosort)**
  ·
 **[Try Live Demo](https://ecosort-materials.openoleander4.chatgpt.site/)**
+
+## Embedded Systems and IoT Projects
+
+### Animal Tracking and Geofencing — Major Project
+
+I independently built an ESP32 tracker that uses GNSS coordinates and the Haversine formula to detect boundary crossings. It combines motion sensing, ESP-NOW communication and a local buzzer with backup SMS alerts through a SIM800C module.
+
+In line-of-sight tests up to **160 m**, more than **98%** of ESP-NOW packets arrived successfully. The buzzer sounded an average of **412 ms** after a boundary breach.
+
+### BoltGuard AI — Bolt Loosening Detection
+
+I built an ESP32 prototype that monitors vibration (SW-420) and force (FSR402) for changes associated with bolt loosening. An OLED and multicolour LEDs display the system state. A TB6612FNG driver controls a DC vibration motor for physical alerts.
+
+### Smart City Drainage Monitoring — April 2026
+
+I programmed an ESP32 in Embedded C/C++ to flag potential blockages using water-flow and ultrasonic readings. A DHT11 measures temperature and humidity. The system sends readings and mobile alerts over Wi-Fi using TCP/IP.
+
+**Research submission** · Smart City Drainage Monitoring System with Blockage Detection — submitted to NCISF 2026, under review.
+
+## Internship
+
+**AeroSphere Nexus · Centre for Research and Innovation (CRCE)** · June–July 2025
+
+I researched camera, thermal imaging, LiDAR and AI-assisted defect detection options for an aircraft inspection UAV concept. I also surveyed airline and maintenance stakeholders in India and the Gulf.
+
+## Certificates
+
+- Mastering Microcontroller and Embedded Driver Development — Udemy
+- Embedded Systems Certification — Sanfoundry
+- Telecom Network Evolution: 2G-to-6G Technologies, Architecture, and Key Concepts — LinkedIn Learning
+- Introduction to Network Routing — LinkedIn Learning
 
 ## Technical Training
 
