@@ -7,17 +7,6 @@ I write C++ firmware for ESP32 devices and build Python services that process se
 
 [Email me](mailto:jayanthkc262@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jayanth-k--c/) · [Hardware](#embedded-hardware-and-iot) · [Software](#software-engineering-and-applied-ai) · [Internships](#internships)
 
-<table>
-<tr>
-<td width="55%" align="center"><a href="https://github.com/jayanthkc262-byte/animal-tracking"><img src="https://github.com/jayanthkc262-byte/animal-tracking/blob/main/prototype.webp?raw=true" alt="ESP32 animal tracker prototype with solar panel, battery pack and connected modules" width="100%"></a></td>
-<td width="45%" align="center"><a href="https://github.com/jayanthkc262-byte/ecosort"><img src="https://github.com/jayanthkc262-byte/ecosort/blob/main/reports/EcoSort-Studio.jpg?raw=true" alt="EcoSort Studio identifying a plastic bottle in a sample image" width="100%"></a></td>
-</tr>
-<tr>
-<td align="center"><strong>Animal Tracking</strong><br><a href="https://github.com/jayanthkc262-byte/animal-tracking/blob/main/hardware/README.md">Hardware setup</a> · <a href="https://iot-animal-tracking.mauveminnow256.chatgpt.site/#demo">Simulate a crossing</a></td>
-<td align="center"><strong>EcoSort</strong><br><a href="https://github.com/jayanthkc262-byte/ecosort/blob/main/app.py">FastAPI code</a> · <a href="https://ecosort-studio.prosperousolm128.chatgpt.site/">Classify a photo</a></td>
-</tr>
-</table>
-
 ## Embedded hardware and IoT
 
 ### [Animal Tracking and Geofencing](https://github.com/jayanthkc262-byte/animal-tracking) · Major project
@@ -26,7 +15,7 @@ I programmed an ESP32 to check GPS positions against a geofence and send alerts 
 
 Our team measured **over 98% packet delivery** at line-of-sight distances up to **160 m**. The original prototype averaged **412 ms** from a simulated crossing to the buzzer.
 
-[Prototype photo](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/prototype.webp) · [Firmware](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/firmware) · [GPS parser tests](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/test_parser.py)
+[Hardware setup](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/hardware/README.md) · [Firmware](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/firmware) · [GPS parser tests](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/test_parser.py) · [Simulate a crossing](https://iot-animal-tracking.mauveminnow256.chatgpt.site/#demo)
 
 ### [Smart City Drainage Monitoring](https://github.com/jayanthkc262-byte/smart-drainage)
 
@@ -45,7 +34,7 @@ I wrote ESP32 code to flag abnormal water levels and flow, display readings on a
 
 I connected a React upload form to a FastAPI endpoint and tested the confidence threshold that sends uncertain predictions for human review. The upgraded six-class model correctly classified **460 of 505 TrashNet test images (91.09%)**. The public demo runs inference in the browser.
 
-[Try a sample as a guest](https://ecosort-studio.prosperousolm128.chatgpt.site/) · [Model evaluation](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/MODEL.md) · [Test notes](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/QA.md)
+[Try a sample as a guest](https://ecosort-studio.prosperousolm128.chatgpt.site/) · [FastAPI code](https://github.com/jayanthkc262-byte/ecosort/blob/main/app.py) · [Model evaluation](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/MODEL.md) · [Test notes](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/QA.md)
 
 ### [PrognosAI](https://github.com/jayanthkc262-byte/prognosai) · Predictive maintenance
 
