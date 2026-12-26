@@ -1,71 +1,46 @@
-# Hi, I'm Jayanth K C 👋
+# Jayanth K C
 
 **Software engineering · Applied AI · Embedded systems**  
-B.Tech in Electronics and Communication Engineering, Class of 2027  
-JAIN (Deemed-to-be University) · Bengaluru, India
+B.Tech in Electronics and Communication Engineering · JAIN (Deemed-to-be University) · Bengaluru · 2027
 
-I build Python APIs, machine learning applications and ESP32 monitoring systems. In EcoSort, uncertain predictions go to a person for review. In our animal tracking project, a boundary crossing triggers a local alarm even when the internet is down.
+I build and test Python APIs with FastAPI and Flask, and write C++ for the ESP32. My projects range from computer vision for waste sorting to a geofence alarm that works offline.
 
 **Open to internships and graduate roles** in software development, testing and embedded systems.
 
-## Interactive projects
+## Selected projects
 
-| Project | Try it in your browser |
+| Project & source code | What to try |
 | --- | --- |
-| [**EcoSort**](https://github.com/jayanthkc262-byte/ecosort) | [Classify a waste image](https://ecosort-studio.prosperousolm128.chatgpt.site/) · Choose **Continue as guest** to try a sample. |
-| [**PrognosAI**](https://github.com/jayanthkc262-byte/prognosai) | [Replay engine sensors](https://prognosai-fleet.openoleander4.chatgpt.site/) · Select an engine and track its estimated remaining life. |
-| [**Animal Tracking and Geofencing**](https://github.com/jayanthkc262-byte/animal-tracking) | [Simulate a boundary crossing](https://iot-animal-tracking.mauveminnow256.chatgpt.site/#demo) · Follow the alert and return event. |
-| [**Smart City Drainage Monitoring**](https://github.com/jayanthkc262-byte/smart-drainage) | [Explore the DrainWatch map](https://drainwatch-network.flatpike129.chatgpt.site/) · Inspect a simulated blockage and its sensor history. |
+| [**EcoSort**](https://github.com/jayanthkc262-byte/ecosort) | [Classify a photo](https://ecosort-studio.prosperousolm128.chatgpt.site/) as a guest. The six-class model correctly classified **460 of 505** TrashNet test images (**91.09%**). |
+| [**PrognosAI**](https://github.com/jayanthkc262-byte/prognosai) | [Replay engine telemetry](https://prognosai-fleet.openoleander4.chatgpt.site/) and watch the remaining life estimate change. Our team used **21 sensor channels** from **707 simulated turbofans**. |
+| [**Animal Tracking and Geofencing**](https://github.com/jayanthkc262-byte/animal-tracking) | [Open Demo forest](https://iot-animal-tracking.mauveminnow256.chatgpt.site/#demo) and select **Cross fence**. Our original ESP32 prototype averaged **412 ms** from a simulated crossing to the buzzer. |
+| [**Smart City Drainage Monitoring**](https://github.com/jayanthkc262-byte/smart-drainage) | [Open DrainWatch](https://drainwatch-network.flatpike129.chatgpt.site/) and choose **Map** to investigate blockage alerts across **180 simulated sites** in Karnataka. |
 
-### EcoSort
+<details>
+<summary><strong>Benchmarks, tests and hardware details</strong></summary>
 
-EcoSort classifies six waste materials and flags uncertain predictions for human review. The browser runs inference on the device. The Python edition uses FastAPI and SQLite.
+- **EcoSort** improved from 438 to 460 correct classifications on the same 505 images. The score measures material classification. Finding multiple objects in a scene is a separate task. [Model evaluation](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/MODEL.md) · [Test notes](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/QA.md)
+- **PrognosAI** replays GRU predictions across 104,897 NASA C-MAPSS operating cycles. A separate XGBoost model scores CSV uploads in the browser. All 22 tests passed in the local Python edition.
+- **Animal Tracking** was our major project. Our team recorded over 98% packet delivery in line-of-sight tests at distances up to 160 m. The public demo uses fictional animals. The updated ESP-NOW receiver still needs hardware retesting. [Firmware](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/firmware) · [Tests](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/tests)
+- **Smart City Drainage Monitoring** began as an ESP32 prototype measuring flow, clearance, gas sensor response, temperature and humidity. We submitted *Smart City Drainage Monitoring System with Blockage Detection* to NCISF 2026. [Engineering notes](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/TECHNICAL.md) · [Simulation data](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/datasets/README.md)
 
-On the same 505 TrashNet test images, the upgraded model classified **460 correctly (91.09%)**, up from 438 (86.73%). This measures material classification. Locating multiple objects in a single photo remains a separate challenge.
-
-[Model and evaluation](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/MODEL.md) · [Test notes](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/QA.md)
-
-### PrognosAI
-
-Our team used NASA C-MAPSS data to estimate how many operating cycles a turbofan engine has left. The dashboard replays **21 sensor channels across 707 simulated engines and 104,897 cycles**. It shows precomputed GRU estimates and runs a separate XGBoost model on uploaded CSV files.
-
-All **22 tests** passed in the local Python edition, covering predictions, API responses, input validation and downloads. [Explore the browser edition](https://github.com/jayanthkc262-byte/prognosai)
-
-### Animal Tracking and Geofencing · Major project
-
-Our ESP32 transmitter checks GPS positions against a circular boundary. A second ESP32 receives alerts over ESP-NOW and sounds a buzzer without an internet connection. The system also supports optional SIM800C SMS alerts.
-
-Our original team tests recorded **over 98% packet delivery** at line-of-sight distances up to **160 m** and a **412 ms** average delay from a simulated crossing to the buzzer. The public demo uses fictional animals. The updated receiver firmware still needs hardware retesting.
-
-[Field firmware](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/firmware) · [Automated tests](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/tests)
-
-### Smart City Drainage Monitoring · April 2026
-
-Our ESP32 prototype measured water flow, clearance above the water, gas sensor response, temperature and humidity. The DrainWatch dashboard uses synthetic readings to simulate **180 sites across Karnataka** and lets visitors investigate blockage alerts.
-
-[Engineering notes](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/TECHNICAL.md) · [Simulation data](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/datasets/README.md)
-
-**Research submission** · *Smart City Drainage Monitoring System with Blockage Detection* was submitted to NCISF 2026.
+</details>
 
 ## Embedded experiments
 
-**[RFID Asset Monitor](https://github.com/jayanthkc262-byte/rfid-asset-monitor)** · An ESP32 reads MFRC522 tags and shows recent scan status and a real-time clock on an OLED. A green LED and buzzer pulse together every 300 ms. [Six host-side C++ assertions](https://github.com/jayanthkc262-byte/rfid-asset-monitor/blob/main/test.cpp) check startup, pulse timing and timeout behaviour. Board tests are pending.
-
-**[BoltGuard AI](https://github.com/jayanthkc262-byte/boltguard)** · Can a change in clamping conditions produce a repeatable sensor signal? An Arduino UNO Q records average FSR402 readings and counts SW-420 vibration transitions in five-second windows. Looseness classification still requires calibration and labelled trials.
+- [**BoltGuard AI**](https://github.com/jayanthkc262-byte/boltguard) · An Arduino UNO Q compares relative force readings and vibration counts in five-second windows. Classifying bolt looseness still requires labelled trials.
+- [**RFID Asset Monitor**](https://github.com/jayanthkc262-byte/rfid-asset-monitor) · An ESP32 shows recent scans and clock time on an OLED. [Six C++ assertions](https://github.com/jayanthkc262-byte/rfid-asset-monitor/blob/main/test.cpp) check LED and buzzer timing, startup and timeout behaviour. Board tests are pending.
 
 ## Internships
 
-**AeroSphere Nexus · Centre for Research and Innovation (CRCE)**  
-Intern · June–July 2025
+**AeroSphere Nexus · Centre for Research and Innovation (CRCE)** · Jun–Jul 2025  
+I surveyed aircraft maintenance and airline teams in India and the Gulf and compared camera, thermal imaging, LiDAR and AI-assisted inspection options for a UAV concept.
 
-I surveyed airline and maintenance teams in India and the Gulf about aircraft inspection needs. I compared cameras, thermal imaging, LiDAR and AI-assisted defect detection for an inspection UAV concept.
+**TRINITYM AI Analytics LLP · AI Analytics Intern** · Feb–Mar 2025  
+I analysed more than **10,000 records** in Python and tested how prompt wording affected response quality across three analytics workflows.
 
-**TRINITYM AI Analytics LLP**  
-AI Analytics Intern · February–March 2025
-
-I analysed more than 10,000 records in Python and designed prompts for three analytics workflows. I tested how changes in wording affected response quality.
-
-## Technologies and tools
+<details>
+<summary><strong>Technologies and tools</strong></summary>
 
 | Area | Tools and techniques |
 | --- | --- |
@@ -73,6 +48,8 @@ I analysed more than 10,000 records in Python and designed prompts for three ana
 | Machine learning | NumPy, MobileNetV2/V3, ONNX Runtime, GRU, XGBoost, model evaluation |
 | Embedded systems | ESP32, Arduino UNO Q, ESP-NOW, UART, SPI, I²C, GNSS, GSM, TCP/IP |
 | Testing and development | Python unittest, C++ assertions, Postman, GitHub Actions, VS Code, Arduino IDE |
+
+</details>
 
 <details>
 <summary><strong>Certificates, training and engineering activities</strong></summary>
