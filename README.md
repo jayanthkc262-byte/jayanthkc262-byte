@@ -1,45 +1,65 @@
 # Jayanth K C
 
 **Hardware & Software Engineering** · Embedded systems, Python APIs and applied AI  
-B.Tech in Electronics and Communication Engineering · JAIN (Deemed-to-be University) · Bengaluru · Class of 2027
+B.Tech in Electronics and Communication Engineering · JAIN (Deemed-to-be University) · Bengaluru · 2027
 
-I connect sensors to microcontrollers, write C++ firmware and build Python APIs that turn readings into alerts. My software projects use computer vision to sort waste and sensor data to estimate engine life.
+I write C++ firmware for ESP32 devices and build Python services that process sensor data and images. I’m looking for internships and graduate roles in **embedded systems, software engineering and test automation**.
 
-[Embedded hardware & IoT](#embedded-hardware-and-iot) · [Software engineering & applied AI](#software-engineering-and-applied-ai) · [Internships](#internships)
+[Email me](mailto:jayanthkc262@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jayanth-k--c/) · [Hardware](#embedded-hardware-and-iot) · [Software](#software-engineering-and-applied-ai) · [Internships](#internships)
 
-**Open to internships and graduate roles in embedded systems and software engineering.**
+<table>
+<tr>
+<td width="55%" align="center"><a href="https://github.com/jayanthkc262-byte/animal-tracking"><img src="https://github.com/jayanthkc262-byte/animal-tracking/blob/main/prototype.webp?raw=true" alt="ESP32 animal tracker prototype with solar panel, battery pack and connected modules" width="100%"></a></td>
+<td width="45%" align="center"><a href="https://github.com/jayanthkc262-byte/ecosort"><img src="https://github.com/jayanthkc262-byte/ecosort/blob/main/reports/EcoSort-Studio.jpg?raw=true" alt="EcoSort Studio identifying a plastic bottle in a sample image" width="100%"></a></td>
+</tr>
+<tr>
+<td align="center"><strong>Animal Tracking</strong><br><a href="https://github.com/jayanthkc262-byte/animal-tracking/blob/main/hardware/README.md">Hardware setup</a> · <a href="https://iot-animal-tracking.mauveminnow256.chatgpt.site/#demo">Simulate a crossing</a></td>
+<td align="center"><strong>EcoSort</strong><br><a href="https://github.com/jayanthkc262-byte/ecosort/blob/main/app.py">FastAPI code</a> · <a href="https://ecosort-studio.prosperousolm128.chatgpt.site/">Classify a photo</a></td>
+</tr>
+</table>
 
 ## Embedded hardware and IoT
 
 ### [Animal Tracking and Geofencing](https://github.com/jayanthkc262-byte/animal-tracking) · Major project
 
-Our team built a two-board ESP32 system. The transmitter checks GPS coordinates against a geofence and sends an ESP-NOW packet to a receiver with an LCD and buzzer. The alarm works offline. The original prototype averaged **412 ms** from a simulated boundary crossing to the buzzer.
+I programmed an ESP32 to check GPS positions against a geofence and send alerts over ESP-NOW. A second board sounds the buzzer without internet access. I also built a Flask and SQLite dashboard to map recorded routes.
 
-[Hardware setup](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/hardware/README.md) · [Firmware](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/firmware) · [Simulate a crossing](https://iot-animal-tracking.mauveminnow256.chatgpt.site/#demo)
+Our team measured **over 98% packet delivery** at line-of-sight distances up to **160 m**. The original prototype averaged **412 ms** from a simulated crossing to the buzzer.
+
+[Prototype photo](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/prototype.webp) · [Firmware](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/firmware) · [GPS parser tests](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/test_parser.py)
 
 ### [Smart City Drainage Monitoring](https://github.com/jayanthkc262-byte/smart-drainage)
 
-Our ESP32 prototype measured water flow and the distance from an ultrasonic sensor to the water surface. It also tracked gas sensor readings, temperature and humidity. An LCD displayed the readings locally and Wi-Fi carried alerts to the app. The DrainWatch demo uses **180 simulated sites** across Karnataka.
+I wrote ESP32 code to flag abnormal water levels and flow, display readings on an LCD and send alerts over Wi-Fi. Our prototype also monitored gas sensor response, temperature and humidity. The DrainWatch map uses synthetic data for **180 simulated sites** across Karnataka.
 
-[Sensor wiring](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/hardware/README.md) · [ESP32 firmware](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/hardware/DrainNode/DrainNode.ino) · [Explore the drainage simulation](https://drainwatch-network.flatpike129.chatgpt.site/)
+[Sensor wiring](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/hardware/README.md) · [ESP32 firmware](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/hardware/DrainNode/DrainNode.ino) · [Explore the simulation](https://drainwatch-network.flatpike129.chatgpt.site/)
 
-- [**BoltGuard AI**](https://github.com/jayanthkc262-byte/boltguard) · An Arduino UNO Q samples an FSR402 force sensor and counts SW-420 vibration transitions over five-second windows. Bolt loosening classification still requires labelled trials.
-- [**RFID Asset Monitor**](https://github.com/jayanthkc262-byte/rfid-asset-monitor) · An ESP32 reads MFRC522 tags and displays scan status and clock time on an OLED. [Six C++ assertions](https://github.com/jayanthkc262-byte/rfid-asset-monitor/blob/main/test.cpp) check startup, LED and buzzer timing, and timeout behaviour. Board tests are pending.
+### Bench experiments
+
+- [**BoltGuard AI**](https://github.com/jayanthkc262-byte/boltguard) · An Arduino UNO Q samples an FSR402 and counts SW-420 vibration transitions in [five-second windows](https://github.com/jayanthkc262-byte/boltguard/blob/main/BoltGuard_Calibration.ino). Classifying bolt looseness still requires labelled trials.
+- [**RFID Asset Monitor**](https://github.com/jayanthkc262-byte/rfid-asset-monitor) · An ESP32 reads MFRC522 tags and displays scan status and clock time on an OLED. [Six C++ assertions](https://github.com/jayanthkc262-byte/rfid-asset-monitor/blob/main/test.cpp) check startup, indicator timing and timeout behaviour. Board tests are pending.
 
 ## Software engineering and applied AI
 
-| Project & source code | Engineering work | Demo |
-| --- | --- | --- |
-| [**EcoSort**](https://github.com/jayanthkc262-byte/ecosort) | A six-class waste classifier flags uncertain predictions for review. It correctly classified **460 of 505** TrashNet test images (**91.09%**). The Python edition uses FastAPI and SQLite. | [Classify a photo](https://ecosort-studio.prosperousolm128.chatgpt.site/) |
-| [**PrognosAI**](https://github.com/jayanthkc262-byte/prognosai) | Our team used **21 sensor channels** from **707 simulated turbofans** to estimate remaining useful life. The dashboard replays GRU predictions and runs XGBoost on uploaded CSV files. | [Replay engine telemetry](https://prognosai-fleet.openoleander4.chatgpt.site/) |
+### [EcoSort](https://github.com/jayanthkc262-byte/ecosort) · Computer vision
+
+I connected a React upload form to a FastAPI endpoint and tested the confidence threshold that sends uncertain predictions for human review. The upgraded six-class model correctly classified **460 of 505 TrashNet test images (91.09%)**. The public demo runs inference in the browser.
+
+[Try a sample as a guest](https://ecosort-studio.prosperousolm128.chatgpt.site/) · [Model evaluation](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/MODEL.md) · [Test notes](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/QA.md)
+
+### [PrognosAI](https://github.com/jayanthkc262-byte/prognosai) · Predictive maintenance
+
+I worked with a teammate to scale NASA C-MAPSS sensor data and train a GRU to estimate remaining engine life. The dashboard replays **21 sensor channels** across **707 simulated turbofans**. A separate XGBoost model scores CSV uploads in the browser.
+
+[Replay engine telemetry](https://prognosai-fleet.openoleander4.chatgpt.site/) · [Threshold and CSV tests](https://github.com/jayanthkc262-byte/prognosai/blob/main/test.cjs)
 
 <details>
-<summary><strong>Test results, benchmarks and research</strong></summary>
+<summary><strong>Validation, limitations and research</strong></summary>
 
-- **Animal Tracking** · Our original team tests recorded over 98% packet delivery at line-of-sight distances up to 160 m. The updated receiver needs hardware retesting. The simulation uses fictional animals. [Automated tests](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/tests)
+- **Animal Tracking** · The [parser tests](https://github.com/jayanthkc262-byte/animal-tracking/blob/main/test_parser.py) cover invalid data, missing GPS fixes, boundary status and battery readings. The public simulation uses fictional animals. The updated receiver requires hardware retesting. [Test suite](https://github.com/jayanthkc262-byte/animal-tracking/tree/main/tests)
 - **Smart City Drainage Monitoring** · We submitted *Smart City Drainage Monitoring System with Blockage Detection* to NCISF 2026. [Engineering notes](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/TECHNICAL.md) · [Simulation data](https://github.com/jayanthkc262-byte/smart-drainage/blob/main/datasets/README.md)
-- **EcoSort** · Accuracy rose from 86.73% to 91.09% on the same 505 test images. The benchmark measures material classification. Locating multiple objects in a photo is evaluated separately. [Model evaluation](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/MODEL.md) · [Test notes](https://github.com/jayanthkc262-byte/ecosort/blob/main/guide/QA.md)
-- **PrognosAI** · The NASA C-MAPSS replay covers 104,897 operating cycles. All 22 tests passed in the local Python edition, covering predictions, API responses, input validation and downloads.
+- **EcoSort** · The earlier model classified 438 of the same 505 images correctly (86.73%). The benchmark measures material classification. Detecting multiple objects in a scene is evaluated separately.
+- **PrognosAI** · The replay covers 104,897 operating cycles. All 22 tests passed in the local Python edition, including predictions, API responses, input validation and downloads.
 
 </details>
 
